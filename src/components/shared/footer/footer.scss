@@ -1,11 +1,19 @@
+@use "../../../styles/variables" as vars;
+
 .footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-  padding: 20px max(40px, calc((100% - 1360px) / 2));
+  border-top: 1px solid #ffffff1f;
   color: #fff;
   background: #000;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px 48px;
+    max-width: vars.$desktop;
+    margin-inline: auto;
+    padding: 32px 40px;
+  }
 
   &__logo {
     display: inline-flex;
@@ -18,40 +26,63 @@
     object-fit: contain;
   }
 
+  &__title {
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
   &__contacts {
-    display: grid;
-    gap: 6px;
-    text-align: right;
-    font-style: normal;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      min-width: 0;
+    }
   }
 
   &__contact {
-    margin: 0;
+    display: grid;
+    gap: 2px;
+    height: 100%;
+    padding: 8px 14px;
+    border: 1px solid #404040;
+    border-radius: 8px;
     color: inherit;
     text-decoration: none;
+    overflow-wrap: anywhere;
+
+    &:hover {
+      border-color: #f5b50a;
+      background: #17140d;
+    }
   }
 
-  a.footer__contact:hover {
+  &__name {
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  &__handle {
     color: #f5b50a;
+    font-size: 13px;
   }
 
   &__logo:focus-visible,
-  a.footer__contact:focus-visible {
+  &__contact:focus-visible {
     outline: 2px solid #f5b50a;
     outline-offset: 4px;
   }
 
   @media (max-width: 600px) {
-    padding-inline: 20px;
-  }
-
-  @media (max-width: 480px) {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 20px;
-
-    &__contacts {
-      text-align: left;
+    &__inner {
+      align-items: flex-start;
+      flex-direction: column;
+      padding: 24px 20px;
     }
   }
 }

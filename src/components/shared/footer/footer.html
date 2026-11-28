@@ -1,17 +1,31 @@
 <footer class="footer">
-  <a class="footer__logo" href="{{basePath}}" aria-label="edOK — главная">
-    <img
-      class="footer__logo-img"
-      src="/src/assets/images/logo.png"
-      alt="edOK"
-      width="370"
-      height="300"
-    />
-  </a>
+  <div class="footer__inner">
+    <a class="footer__logo" href="{{basePath}}" aria-label="edOK, главная">
+      <img
+        class="footer__logo-img"
+        src="/src/assets/images/logo.png"
+        alt="edOK"
+        width="370"
+        height="300"
+      />
+    </a>
 
-  <div class="footer__contacts">
-    <p><strong>Разработчики</strong></p>
-    <a class="footer__contact" href="https://t.me/ssidratt">Sona · @ssidratt</a>
-    <a class="footer__contact" href="https://t.me/AlexHiriavenko">Alexey · @AlexHiriavenko</a>
+    <section class="footer__developers" aria-labelledby="footer-developers-title">
+      <h2 class="footer__title" id="footer-developers-title">Разработчики</h2>
+      <ul class="footer__contacts">
+        <li>
+          <a class="footer__contact" href="https://t.me/ssidratt">
+            <span class="footer__name">Sona</span>
+            <span class="footer__handle">@ssidratt</span>
+          </a>
+        </li>
+        <li>
+          <a class="footer__contact" href="https://t.me/AlexHiriavenko">
+            <span class="footer__name">Alexey</span>
+            <span class="footer__handle">@AlexHiriavenko</span>
+          </a>
+        </li>
+      </ul>
+    </section>
   </div>
 </footer>
